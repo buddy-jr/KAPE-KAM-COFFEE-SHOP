@@ -49,6 +49,10 @@ export default function CartScreen({ navigation, route }) {
   );
 }
 
+let scores = [45, 88, 92];
+let passingScores = [];
+let idx = 0;
+
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   empty: { textAlign: 'center', color: '#888', marginTop: 20 },
