@@ -50,6 +50,13 @@ class Square extends Shape {
   draw() { return "Drawing a square."; }
 }
 
+// Requirement 4: Object instance 1
+const s1 = new Shape();
+// Requirement 4: Object instance 2
+const s2 = new Circle();
+// Requirement 4: Object instance 3
+const s3 = new Square();
+
 const styles = StyleSheet.create({
   container: { flex: 1, justifyContent: 'center', padding: 24, backgroundColor: '#fff', alignItems: 'center' },
   logo: { width: 80, height: 80, borderRadius: 40, marginBottom: 12 },
