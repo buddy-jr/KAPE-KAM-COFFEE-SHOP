@@ -51,6 +51,14 @@ export default function CustomizeScreen({ navigation, route }) {
   );
 }
 
+// Requirement 1: Class 1
+class BankAccount {
+  // Requirement 2: Encapsulation (private field)
+  #balance = 0;
+  constructor(initialBalance) {
+    this.#balance = initialBalance;
+  }
+
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   largeImage: { width: '100%', height: 200, borderRadius: 12, marginBottom: 12, resizeMode: 'cover' },
