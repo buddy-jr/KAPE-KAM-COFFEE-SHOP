@@ -57,6 +57,10 @@ const s2 = new Circle();
 // Requirement 4: Object instance 3
 const s3 = new Square();
 
+console.log(s1.draw());
+console.log(s2.draw());
+console.log(s3.draw());
+
 const styles = StyleSheet.create({
   container: { flex: 1, justifyContent: 'center', padding: 24, backgroundColor: '#fff', alignItems: 'center' },
   logo: { width: 80, height: 80, borderRadius: 40, marginBottom: 12 },
