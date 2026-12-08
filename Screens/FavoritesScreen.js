@@ -30,6 +30,10 @@ export default function FavoritesScreen({ navigation, route }) {
     </View>
   );
 }
+// Requirement 3: Arrow function 1 & Requirement 2: Spread operator on objects
+const mergeObj = (obj1, obj2) => ({ ...obj1, ...obj2 });
+// Requirement 3: Arrow function 2
+const printObj = (obj) => console.log(obj);
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
