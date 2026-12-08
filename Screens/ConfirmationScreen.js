@@ -20,17 +20,8 @@ export default function ConfirmationScreen({ navigation, route }) {
   );
 }
 
-const user1 = { id: 1, profile: { name: "Alice", address: { city: "Calbayog" } } };
-const user2 = { id: 2, profile: null };
-
-const { profile: p1 } = user1;
-const { profile: p2 } = user2;
-
-console.log(p1?.address?.city);
-console.log(p2?.address?.city);
-
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 24, justifyContent: 'center', alignItems: 'center', backgroundColor: '#fff' },
+  container: { flex: 1, padding: 25, justifyContent: 'center', alignItems: 'center', backgroundColor: '#fff' },
   title: { fontSize: 22, fontWeight: '700', color: BROWN },
   codeBox: { backgroundColor: CREAM, paddingVertical: 12, paddingHorizontal: 24, borderRadius: 12, alignItems: 'center', marginVertical: 16 },
   codeLabel: { fontSize: 11, color: '#8A7565' },
