@@ -49,27 +49,11 @@ export default function CartScreen({ navigation, route }) {
   );
 }
 
-let scores = [45, 88, 92];
-let passingScores = [];
-let idx = 0;
-
-for (let i = 0; i < scores.length; i++) {
-  if (scores[i] >= 75) {
-    passingScores.push(scores[i]);
-  } else if (scores[i] >= 50) {
-    idx++;
-  }
-}
-
-console.log(passingScores);
-
-
-
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   empty: { textAlign: 'center', color: '#888', marginTop: 20 },
   cardRow: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#f9f9f9', padding: 12, borderRadius: 10, marginBottom: 8 },
-  thumb: { width: 44, height: 44, borderRadius: 8, marginRight: 12, resizeMode: 'cover' },
+  thumb: { width: 44, height: 34, borderRadius: 8, marginRight: 12, resizeMode: 'cover' },
   itemInfo: { flex: 1 },
   itemName: { fontWeight: '600' },
   itemDetails: { color: '#666', fontSize: 12 },
