@@ -31,6 +31,17 @@ export default function LoginScreen({ navigation, route }) {
     </View>
   );
 }
+// Requirement 1: Class 1
+class Shape {
+  // Requirement 3: Polymorphism base method
+  draw() { return "Drawing a shape."; }
+}
+
+// Requirement 1: Class 2 & Requirement 2: Inheritance
+class Circle extends Shape {
+  // Requirement 3: Polymorphism overridden method 1
+  draw() { return "Drawing a circle."; }
+}
 
 const styles = StyleSheet.create({
   container: { flex: 1, justifyContent: 'center', padding: 24, backgroundColor: '#fff', alignItems: 'center' },
