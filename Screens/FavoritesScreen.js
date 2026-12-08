@@ -31,23 +31,8 @@ export default function FavoritesScreen({ navigation, route }) {
   );
 }
 
-// Requirement 3: Arrow function 1 & Requirement 2: Spread operator on objects
-const mergeObj = (obj1, obj2) => ({ ...obj1, ...obj2 });
-// Requirement 3: Arrow function 2
-const printObj = (obj) => console.log(obj);
-
-// Requirement 1: Object literal 1
-const baseInfo = { name: "Goy", role: "Jungler" };
-// Requirement 1: Object literal 2
-const extraInfo = { location: "Calbayog", status: "Active" };
-
-const fullUser = mergeObj(baseInfo, extraInfo);
-printObj(fullUser);
-
-
-
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 16, backgroundColor: '#fff' },
+  container: { flex: 1, padding: 17, backgroundColor: '#fff' },
   empty: { textAlign: 'center', color: '#888', marginTop: 20 },
   cardRow: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#f9f9f9', padding: 12, borderRadius: 10, marginBottom: 8, justifyContent: 'space-between' },
   drinkInfo: { flexDirection: 'row', alignItems: 'center', flex: 1 },
