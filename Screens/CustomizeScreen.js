@@ -71,6 +71,13 @@ class BankAccount {
   }
 }
 
+// Requirement 1: Class 2
+class SavingsAccount extends BankAccount {
+  addInterest() {
+    this.deposit(this.getBalance() * 0.05);
+  }
+}
+
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   largeImage: { width: '100%', height: 200, borderRadius: 12, marginBottom: 12, resizeMode: 'cover' },
