@@ -65,6 +65,11 @@ class BankAccount {
       this.#balance += amount;
     }
   }
+  // Requirement 3: Method 2
+  getBalance() {
+    return this.#balance;
+  }
+}
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
