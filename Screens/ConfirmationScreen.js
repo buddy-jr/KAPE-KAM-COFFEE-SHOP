@@ -23,6 +23,9 @@ export default function ConfirmationScreen({ navigation, route }) {
 const user1 = { id: 1, profile: { name: "Alice", address: { city: "Calbayog" } } };
 const user2 = { id: 2, profile: null };
 
+const { profile: p1 } = user1;
+const { profile: p2 } = user2;
+
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 24, justifyContent: 'center', alignItems: 'center', backgroundColor: '#fff' },
   title: { fontSize: 22, fontWeight: '700', color: BROWN },
