@@ -35,7 +35,8 @@ export default function OrdersScreen({ route }) {
     </View>
   );
 }
-
+// Requirement 1: Let variable 1
+let count = 0;
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   empty: { textAlign: 'center', color: '#888', marginTop: 20 },
