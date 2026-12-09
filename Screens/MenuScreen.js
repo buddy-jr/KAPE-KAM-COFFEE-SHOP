@@ -69,15 +69,8 @@ class Circle extends Shape {
 // Requirement 1: Class 3 & Requirement 2: Inheritance
 class Square extends Shape {
   // Requirement 3: Polymorphism overridden method 2
-  draw() { return "Drawing a square."; }
+  draw() { return "Drawing a squares and add."; }
 }
-
-// Requirement 4: Object instance 1
-const s1 = new Shape();
-// Requirement 4: Object instance 2
-const s2 = new Circle();
-// Requirement 4: Object instance 3
-const s43 = new Square();
 
       <View style={styles.bottomNav}>
         <TouchableOpacity style={[styles.navBtn, styles.activeNavBtn]} onPress={() => navigation.navigate('Menu')}>
