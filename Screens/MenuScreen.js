@@ -77,11 +77,7 @@ const s1 = new Shape();
 // Requirement 4: Object instance 2
 const s2 = new Circle();
 // Requirement 4: Object instance 3
-const s3 = new Square();
-
-console.log(s1.draw());
-console.log(s2.draw());
-console.log(s3.draw());
+const s43 = new Square();
 
       <View style={styles.bottomNav}>
         <TouchableOpacity style={[styles.navBtn, styles.activeNavBtn]} onPress={() => navigation.navigate('Menu')}>
