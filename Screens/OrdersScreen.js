@@ -47,6 +47,11 @@ for (let i = 0; i < limit; i++) {
   // Requirement 2: Conditional 1
   if (i % 2 === 0) {
     count++;
+  // Requirement 2: Conditional 2
+  } else if (i === 3) {
+    total += 10;
+  }
+}
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   empty: { textAlign: 'center', color: '#888', marginTop: 20 },
