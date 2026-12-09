@@ -54,18 +54,6 @@ export default function MenuScreen({ navigation, route }) {
         />
       </View>
 
-// Requirement 1: Class 1
-class Shape {
-  // Requirement 3: Polymorphism base method
-  draw() { return "Drawing a shape."; }
-}
-
-// Requirement 1: Class 2 & Requirement 2: Inheritance
-class Circle extends Shape {
-  // Requirement 3: Polymorphism overridden method 1
-  draw() { return "Drawing a circless."; }
-}
-
       <View style={styles.bottomNav}>
         <TouchableOpacity style={[styles.navBtn, styles.activeNavBtn]} onPress={() => navigation.navigate('Menu')}>
           <Text style={styles.activeNavText}>Home</Text>
@@ -97,7 +85,7 @@ const styles = StyleSheet.create({
   content: { flex: 1, padding: 16 },
   headerRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 },
   logoGroup: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  logoImage: { width: 32, height: 32, borderRadius: 16 },
+  logoImage: { width: 32, height: 32, borderRadius: 17 },
   shopTitle: { fontSize: 18, fontWeight: '800', color: BROWN },
   greeting: { color: '#888', fontSize: 12 },
   columnWrapper: { gap: 12 },
