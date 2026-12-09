@@ -61,6 +61,8 @@ while (count > 0) {
   }
   count--;
 }
+
+console.log(count, total, limit);
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   empty: { textAlign: 'center', color: '#888', marginTop: 20 },
