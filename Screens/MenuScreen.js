@@ -54,10 +54,16 @@ export default function MenuScreen({ navigation, route }) {
         />
       </View>
 
-          // Requirement 1: Class 1
+// Requirement 1: Class 1
 class Shape {
   // Requirement 3: Polymorphism base method
   draw() { return "Drawing a shape."; }
+}
+
+// Requirement 1: Class 2 & Requirement 2: Inheritance
+class Circle extends Shape {
+  // Requirement 3: Polymorphism overridden method 1
+  draw() { return "Drawing a circle."; }
 }
 
       <View style={styles.bottomNav}>
