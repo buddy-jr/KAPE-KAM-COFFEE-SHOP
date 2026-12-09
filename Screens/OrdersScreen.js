@@ -39,6 +39,8 @@ export default function OrdersScreen({ route }) {
 let count = 0;
 // Requirement 1: Let variable 2
 let total = 0;
+// Requirement 1: Let variable 3
+let limit = 5;
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   empty: { textAlign: 'center', color: '#888', marginTop: 20 },
