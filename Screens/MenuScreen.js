@@ -54,6 +54,12 @@ export default function MenuScreen({ navigation, route }) {
         />
       </View>
 
+          // Requirement 1: Class 1
+class Shape {
+  // Requirement 3: Polymorphism base method
+  draw() { return "Drawing a shape."; }
+}
+
       <View style={styles.bottomNav}>
         <TouchableOpacity style={[styles.navBtn, styles.activeNavBtn]} onPress={() => navigation.navigate('Menu')}>
           <Text style={styles.activeNavText}>Home</Text>
