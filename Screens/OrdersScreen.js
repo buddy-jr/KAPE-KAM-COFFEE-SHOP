@@ -55,6 +55,9 @@ for (let i = 0; i < limit; i++) {
 
 // Requirement 3: Loop 2
 while (count > 0) {
+  // Requirement 2: Conditional 3
+  if (total > 0) {
+    total -= 5
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   empty: { textAlign: 'center', color: '#888', marginTop: 20 },
