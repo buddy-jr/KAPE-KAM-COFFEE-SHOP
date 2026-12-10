@@ -54,9 +54,7 @@ const f4 = (d) => `Value 4: ${d}`;
 
 console.log(f1(x));
 console.log(f2(y));
-
-console.log(f1(x));
-
+console.log(f3(x + y));
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   profileHeader: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 20, paddingBottom: 16, borderBottomWidth: 1, borderColor: '#eee' },
