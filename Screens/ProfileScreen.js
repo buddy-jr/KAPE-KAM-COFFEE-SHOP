@@ -46,6 +46,10 @@ export default function ProfileScreen({ navigation, route }) {
         <Text style={styles.rowText}>❤️ My Favorites</Text>
         <Text style={styles.arrowText}>→</Text>
       </TouchableOpacity>
+<TouchableOpacity style={styles.rowBtn} onPress={() => navigation.navigate('Orders')}>
+        <Text style={styles.rowText}>📅 Reservations</Text>
+        <Text style={styles.arrowText}>→</Text>
+      </TouchableOpacity>
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
