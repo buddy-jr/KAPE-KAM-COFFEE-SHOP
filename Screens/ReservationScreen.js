@@ -52,6 +52,9 @@ const setA = [1, 2, 3];
 // Requirement 3: Const variable 2
 const setB = [4, 5, 6];
 
+// Requirement 1: Array using .map() (Array 1)
+const mappedA = setA.map((n) => square(n));
+
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   label: { fontWeight: '700', marginTop: 12, marginBottom: 6 },
