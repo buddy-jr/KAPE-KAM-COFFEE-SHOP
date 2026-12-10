@@ -40,6 +40,8 @@ export default function ProfileScreen({ navigation, route }) {
 
 // Requirement 3: Const variable 1
 const x = 10;
+// Requirement 3: Const variable 2
+const y = 20;
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
