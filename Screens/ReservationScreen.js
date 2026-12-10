@@ -42,6 +42,9 @@ export default function ReservationScreen({ navigation, route }) {
   );
 }
 
+// Requirement 2: Arrow function 1
+const square = (x) => x * x;
+
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   label: { fontWeight: '700', marginTop: 12, marginBottom: 6 },
