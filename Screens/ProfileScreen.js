@@ -51,6 +51,9 @@ const f2 = (b) => `Value 2: ${b}`;
 const f3 = (c) => `Value 3: ${c}`;
 // Requirement 1: Arrow function 4 & Requirement 2: Template literal 4
 const f4 = (d) => `Value 4: ${d}`;
+
+console.log(f1(x));
+
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   profileHeader: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 20, paddingBottom: 16, borderBottomWidth: 1, borderColor: '#eee' },
