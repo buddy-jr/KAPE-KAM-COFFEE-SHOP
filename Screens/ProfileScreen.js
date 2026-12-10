@@ -43,6 +43,9 @@ const x = 10;
 // Requirement 3: Const variable 2
 const y = 20;
 
+// Requirement 1: Arrow function 1 & Requirement 2: Template literal 1
+const f1 = (a) => `Value 1: ${a}`;
+
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   profileHeader: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 20, paddingBottom: 16, borderBottomWidth: 1, borderColor: '#eee' },
