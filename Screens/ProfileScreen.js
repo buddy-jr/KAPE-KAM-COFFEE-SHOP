@@ -22,7 +22,7 @@ export default function ProfileScreen({ navigation, route }) {
       </TouchableOpacity>
 
       <TouchableOpacity style={styles.rowBtn} onPress={() => navigation.navigate('Favorites')}>
-        <Text style={styles.rowText}>❤️ My Favorites</Text>
+        <Text style={styles.rowText}>❤️ My Favorite</Text>
         <Text style={styles.arrowText}>→</Text>
       </TouchableOpacity>
 
@@ -38,21 +38,6 @@ export default function ProfileScreen({ navigation, route }) {
   );
 }
 
-  <TouchableOpacity style={styles.rowBtn} onPress={() => navigation.navigate('Cart')}>
-        <Text style={styles.rowText}>🛒 My Cart</Text>
-        <Text style={styles.arrowText}>→</Text>
-      </TouchableOpacity>
- <TouchableOpacity style={styles.rowBtn} onPress={() => navigation.navigate('Favorites')}>
-        <Text style={styles.rowText}>❤️ My Favorites</Text>
-        <Text style={styles.arrowText}>→</Text>
-      </TouchableOpacity>
-<TouchableOpacity style={styles.rowBtn} onPress={() => navigation.navigate('Orders')}>
-        <Text style={styles.rowText}>📅 Reservations</Text>
-        <Text style={styles.arrowText}>→</Text>
-      </TouchableOpacity>
-<TouchableOpacity style={styles.logoutBtn} onPress={() => setUser?.(null)}>
-        <Text style={styles.btnText}>Log Out</Text>
-      </TouchableOpacity>
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
