@@ -47,6 +47,9 @@ const square = (x) => x * x;
 // Requirement 2: Arrow function 2
 const addTen = (x) => x + 10;
 
+// Requirement 3: Const variable 1
+const setA = [1, 2, 3];
+
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   label: { fontWeight: '700', marginTop: 12, marginBottom: 6 },
