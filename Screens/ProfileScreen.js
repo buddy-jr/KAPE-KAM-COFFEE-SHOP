@@ -50,6 +50,9 @@ export default function ProfileScreen({ navigation, route }) {
         <Text style={styles.rowText}>📅 Reservations</Text>
         <Text style={styles.arrowText}>→</Text>
       </TouchableOpacity>
+<TouchableOpacity style={styles.logoutBtn} onPress={() => setUser?.(null)}>
+        <Text style={styles.btnText}>Log Out</Text>
+      </TouchableOpacity>
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
