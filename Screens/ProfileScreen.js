@@ -38,6 +38,9 @@ export default function ProfileScreen({ navigation, route }) {
   );
 }
 
+// Requirement 3: Const variable 1
+const x = 10;
+
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
   profileHeader: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 20, paddingBottom: 16, borderBottomWidth: 1, borderColor: '#eee' },
