@@ -53,6 +53,9 @@ const f3 = (c) => `Value 3: ${c}`;
 const f4 = (d) => `Value 4: ${d}`;
 
 console.log(f1(x));
+console.log(f2(y));
+
+console.log(f1(x));
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
