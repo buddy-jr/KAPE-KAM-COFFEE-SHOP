@@ -42,26 +42,6 @@ export default function ReservationScreen({ navigation, route }) {
   );
 }
 
-// Requirement 2: Arrow function 1
-const square = (x) => x * x;
-// Requirement 2: Arrow function 2
-const addTen = (x) => x + 10;
-
-// Requirement 3: Const variable 1
-const setA = [1, 2, 3];
-// Requirement 3: Const variable 2
-const setB = [4, 5, 6];
-
-// Requirement 1: Array using .map() (Array 1)
-const mappedA = setA.map((n) => square(n));
-// Requirement 1: Array using .map() (Array 2)
-const mappedB = setB.map((n) => addTen(n));
-// Requirement 1: Array using .map() (Array 1)
-const mappedA = setA.map((n) => square(n));
-// Requirement 1: Array using .map() (Array 2)
-const mappedB = setB.map((n) => addTen(n));
-
-console.log(mappedA, mappedB)
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16, backgroundColor: '#fff' },
@@ -69,6 +49,6 @@ const styles = StyleSheet.create({
   input: { borderWidth: 1, borderColor: '#ddd', borderRadius: 10, padding: 12, marginBottom: 10 },
   summaryBox: { backgroundColor: CREAM, padding: 12, borderRadius: 8, marginVertical: 12 },
   totalText: { fontWeight: '700' },
-  btn: { backgroundColor: BROWN, padding: 14, borderRadius: 10, alignItems: 'center', marginTop: 16 },
+  btn: { backgroundColor: BROWN, padding: 14, borderRadius: 11, alignItems: 'center', marginTop: 16 },
   btnText: { color: '#fff', fontWeight: '700' },
 });
